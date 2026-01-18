@@ -75,3 +75,8 @@ Systems designed for small scale collapse under growth.
 - Give them clear names
 - Describe early warning signs
 - Link supporting cases
+
+Related:
+- [[Failure Taxonomy]]
+- [[How to Write a Good Case]]
+
