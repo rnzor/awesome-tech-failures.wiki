@@ -83,3 +83,7 @@ Before opening a PR:
 - Impact described
 - Sources included
 - Speculation labeled
+
+Related:
+- [[Failure Taxonomy]]
+- [[Severity Levels]]
