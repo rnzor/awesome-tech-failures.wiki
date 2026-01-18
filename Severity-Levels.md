@@ -63,3 +63,8 @@ When in doubt:
 - Explain reasoning in the case
 
 Severity can be updated later as new information emerges.
+
+Related:
+- [[Failure Taxonomy]]
+- [[How to Write a Good Case]]
+
