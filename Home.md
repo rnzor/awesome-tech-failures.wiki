@@ -1,4 +1,10 @@
 # Awesome Tech Failures — Wiki
+## Start here
+- [[Failure Taxonomy]]
+- [[Severity Levels]]
+- [[How to Write a Good Case]]
+- [[Failure Patterns]]
+
 
 This Wiki is the *thinking layer* of the project.
 
