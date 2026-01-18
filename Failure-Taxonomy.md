@@ -104,3 +104,8 @@ Failures involving ML/AI systems behaving incorrectly or harmfully.
 - Use **lowercase** tags
 - Prefer existing tags over inventing new ones
 - If unsure, discuss in **Taxonomy & Structure** before adding new categories
+
+Related:
+- [[Severity Levels]]
+- [[Failure Patterns]]
+
